@@ -769,6 +769,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 }
 
 
+
 @media (max-width: 768px) {
   .leaflet-top.leaflet-left {
     top: auto;
@@ -776,4 +777,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
     bottom: 25px; /* المسافة من الأسفل */
     right: 15px;  /* المسافة من اليمين */
   }
+
+  body.ar .leaflet-top.leaflet-right {
+    right: auto !important;
+    left: 10px !important;
+}
 }
