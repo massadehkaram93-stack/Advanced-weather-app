@@ -36,7 +36,7 @@
         left : 20px ;
         z-index: 1000 ;
 
-        background-color: transparent ;
+         background-color: var(--main-text);
         border : none ;
     }
 
@@ -307,7 +307,7 @@
         left : 20px ;
         z-index: 1000 ;
 
-        background-color: transparent ;
+        background-color: var(--main-text);
         border : none ;
     }
 
